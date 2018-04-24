@@ -6,4 +6,4 @@ Við byrjuðum á því og gekk ágætlega(með aðstoð..), settum upp fyrsta n
 
 Færsla 2(24/4/18):
 
-Við stilltum ip addressur á ISP router
+Við stilltum ip addressur á ISP router og switch, lásum okkur til á netacad og létum það nægja(vinnum í þessu betur heima frá).
